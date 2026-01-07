@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECE Microchips | Advanced Electronics Hardware</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <div class="logo">ECE<span style="color:white">CHIPS</span></div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">Innovation</a></li>
+                <li><a href="#products">Hardware</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Next-Gen Microchips</h1>
+            <p>Powering the future with high-performance integrated circuits and embedded systems for industrial and consumer electronics.</p>
+            <a href="#products" class="btn">explore_hardware</a>
+        </div>
+    </section>
+
+    <!-- About / Features -->
+    <section id="about">
+        <h2 class="section-title"><span>Core Innovation</span></h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fas fa-microchip feature-icon"></i>
+                <h3>Nanometer Precision</h3>
+                <p>Built on the latest node process technologies for maximum efficiency and thermal management.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-bolt feature-icon"></i>
+                <h3>Low Power Draw</h3>
+                <p>Optimized architecture ensures longer battery life for portable and IoT applications.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fas fa-network-wired feature-icon"></i>
+                <h3>High Connectivity</h3>
+                <p>Native support for 5G, Wi-Fi 6, and advanced industrial communication protocols.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section id="products">
+        <h2 class="section-title"><span>Product Lineup</span></h2>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">CHIP_A9X</div>
+                <div class="product-info">
+                    <h3 class="product-title">Cortex-A9X Microcontroller</h3>
+                    <p class="product-desc">High-performance MCU for automotive and robotics.</p>
+                    <ul class="product-specs">
+                        <li>300 MHz Clock Speed</li>
+                        <li>2MB Flash Memory</li>
+                        <li>CAN-FD & Ethernet</li>
+                    </ul>
+                    <a href="#contact" class="btn" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Order Sample</a>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">SENSOR_N5</div>
+                <div class="product-info">
+                    <h3 class="product-title">N5 IoT Sensor Hub</h3>
+                    <p class="product-desc">Ultra-low power sensor fusion hub for smart homes.</p>
+                    <ul class="product-specs">
+                        <li>< 5µA Standby Current</li>
+                        <li>I2C / SPI / UART</li>
+                        <li>Built-in DSP</li>
+                    </ul>
+                    <a href="#contact" class="btn" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Order Sample</a>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">RF_MOD_Z3</div>
+                <div class="product-info">
+                    <h3 class="product-title">Z3 RF Transceiver</h3>
+                    <p class="product-desc">Long-range wireless comms for industrial telemetry.</p>
+                    <ul class="product-specs">
+                        <li>Sub-1GHz & 2.4GHz</li>
+                        <li>-120dBm Sensitivity</li>
+                        <li>AES-128 Encryption</li>
+                    </ul>
+                    <a href="#contact" class="btn" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Order Sample</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title"><span>Start Your Project</span></h2>
+        <div class="contact-container">
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name / Company</label>
+                    <input type="text" id="name" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Business Email</label>
+                    <input type="email" id="email" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="interest">Product Interest</label>
+                    <select id="interest" class="form-control">
+                        <option>General Inquiry</option>
+                        <option>Cortex-A9X (MCU)</option>
+                        <option>N5 IoT Sensor Hub</option>
+                        <option>Z3 RF Transceiver</option>
+                        <option>Custom Silicon Design</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Project Details</label>
+                    <textarea id="message" rows="5" class="form-control" required></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%">SEND_INQUIRY</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">ECE<span style="color:white">CHIPS</span></div>
+        <p style="margin-top: 1rem">Innovating the silicon frontier.</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        <p style="font-size: 0.8rem; margin-top: 2rem; opacity: 0.5">&copy; 2026 ECE Microchips. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
